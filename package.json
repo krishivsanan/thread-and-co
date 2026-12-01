@@ -1,0 +1,12 @@
+{
+  "name": "threadco-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Thread & Co. E-commerce Store (React SPA + Express Backend)",
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "client": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "server": "npm --prefix server run dev"
+  }
+}

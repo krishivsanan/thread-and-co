@@ -1,31 +1,4 @@
-/* ==========================================================================
-   CART-STORE.JS  -  Module 4: Cart & Wishlist
-   ------------------------------------------------------------------------
-   This is the site's shared cart + wishlist "database" - except instead
-   of a server, it's saved in the browser's localStorage, so the cart
-   survives page navigation AND a full page refresh (the same problem
-   the original project brief solves with Redux + redux-persist; this is
-   the plain-JS equivalent of that idea).
 
-   EVERY page that touches the cart or wishlist loads this file FIRST,
-   before its own page script. It exposes plain global functions
-   (addToCart, removeFromCart, etc.) - no import/export, since the rest
-   of the site doesn't use JS modules either.
-
-   HOW THIS FILE IS ORGANISED:
-     1. STORAGE HELPERS   - read/write localStorage safely
-     2. CART               - add/remove/update items, totals
-     3. WISHLIST            - add/remove/move-to-cart
-     4. EVENTS               - lets any page react live when the cart/
-                              wishlist changes (e.g. the navbar badge)
-
-   FUTURE INTEGRATION NOTE for Module 6 (Authentication & Backend):
-   Once a real backend + logged-in accounts exist, swap the body of each
-   function below for real API calls (e.g. POST /cart) instead of
-   localStorage - the FUNCTION NAMES here (addToCart, removeFromCart...)
-   are what the rest of the site calls, so keeping those names the same
-   means nothing outside this file has to change.
-   ========================================================================== */
 
 const CART_STORAGE_KEY = "threadco_cart";
 const WISHLIST_STORAGE_KEY = "threadco_wishlist";

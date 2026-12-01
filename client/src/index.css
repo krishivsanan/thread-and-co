@@ -1,0 +1,31 @@
+@import "./css/variables.css";
+@import "./css/base.css";
+@import "./css/navbar.css";
+@import "./css/footer.css";
+@import "./css/components.css";
+@import "./css/loading.css";
+@import "./css/ai-stylist.css";
+@import "./css/home.css";
+@import "./css/products.css";
+@import "./css/product-details.css";
+@import "./css/cart.css";
+@import "./css/wishlist.css";
+@import "./css/checkout.css";
+@import "./css/login.css";
+@import "./css/account.css";
+@import "./css/help.css";
+
+/* App-level enhancements for SPA React routing */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
